@@ -1,0 +1,41 @@
+.admin-login-container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right,#2563eb,#7c3aed);
+  }
+  
+  .admin-login-form{
+    background:white;
+    padding:40px;
+    width:350px;
+    border-radius:18px;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+  }
+  
+  .admin-login-form h1{
+    text-align:center;
+    margin-bottom:10px;
+  }
+  
+  .admin-login-form input{
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:15px;
+  }
+  
+  .admin-login-form button{
+    padding:14px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+  }

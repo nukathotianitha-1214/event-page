@@ -1,0 +1,151 @@
+.events-container{
+    padding:50px;
+    background:linear-gradient(to right,#eef2ff,#f8fafc);
+    min-height:100vh;
+    font-family:Arial, Helvetica, sans-serif;
+  }
+  
+  .title{
+    text-align:center;
+    margin-bottom:50px;
+    color:#111827;
+    font-size:40px;
+    font-weight:bold;
+  }
+  
+  .events-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+  }
+  
+  .event-card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+    transition:0.4s;
+    position:relative;
+  }
+  
+  .event-card:hover{
+    transform:translateY(-10px) scale(1.02);
+  }
+  
+  .event-card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+  }
+  
+  .event-content{
+    padding:22px;
+  }
+  
+  .category{
+    background:#2563eb;
+    color:white;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:14px;
+    display:inline-block;
+    margin-bottom:15px;
+  }
+  
+  .event-content h2{
+    margin-bottom:12px;
+    color:#111827;
+    font-size:24px;
+  }
+  
+  .event-content p{
+    margin:8px 0;
+    color:#4b5563;
+    font-size:16px;
+  }
+  
+  .event-content button{
+    margin-top:20px;
+    width:100%;
+    padding:14px;
+    border:none;
+    background:linear-gradient(to right,#2563eb,#7c3aed);
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.3s;
+  }
+  
+  .event-content button:hover{
+    opacity:0.9;
+  }
+  
+  .popup-overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+  }
+  
+  .popup-form{
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    width:380px;
+    animation:popup 0.3s ease;
+  }
+  
+  @keyframes popup{
+    from{
+      transform:scale(0.8);
+      opacity:0;
+    }
+  
+    to{
+      transform:scale(1);
+      opacity:1;
+    }
+  }
+  
+  .popup-form h2{
+    margin-bottom:25px;
+    text-align:center;
+    color:#111827;
+  }
+  
+  .popup-form form{
+    display:flex;
+    flex-direction:column;
+  }
+  
+  .popup-form input{
+    margin-bottom:18px;
+    padding:14px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    font-size:15px;
+  }
+  
+  .popup-form button{
+    padding:14px;
+    border:none;
+    background:#16a34a;
+    color:white;
+    border-radius:10px;
+    margin-bottom:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+  }
+  
+  .close-btn{
+    background:#dc2626 !important;
+  }
